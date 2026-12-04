@@ -1,0 +1,5 @@
+﻿Data/*.xlsx
+Data/*.xls
+*.tmp
+
+Data/*.zip
